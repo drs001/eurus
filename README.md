@@ -48,7 +48,7 @@ Ative `Wake on Magic Packet` na placa de rede (Windows + BIOS) e reserve um IP f
 
 **3. App iOS**
 
-Baixe [`Eurus.ipa`]([../../releases/latest](https://github.com/drs001/eurus/raw/main/eurus.ipa) e instale via AltStore, Sideloadly ou TrollStore.
+Baixe [`Eurus.ipa`]([eurus/raw/main](https://github.com/drs001/eurus/raw/main/eurus.ipa) e instale via AltStore, Sideloadly ou TrollStore.
 
 > IPA não assinada — precisa de sideload.
 
