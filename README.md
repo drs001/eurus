@@ -67,16 +67,6 @@ Toque em **+** e cadastre:
 | Token | `seu_token` |
 
 ---
-
-## API
-
-| Método | Rota | Descrição |
-|---|---|---|
-| `POST` | `/shutdown?token=...` | Desliga o PC |
-| `GET` | `/stats` | CPU / RAM / disco |
-| `GET` | `/weather` | Clima atual |
-| `WS` | `/ws` | Stats em tempo real |
-
 ---
 
 ## Segurança
