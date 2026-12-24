@@ -1,7 +1,7 @@
 ```markdown
 # Eurus
 
-> Ligue e desligue seu PC pela rede local, deitado na cama.
+> Ligue e desligue seu PC pela rede local,
 
 App iOS (Objective-C) + servidor FastAPI + dashboard web para controle remoto via Wake-on-LAN e HTTP.
 
