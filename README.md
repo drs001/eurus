@@ -14,10 +14,10 @@ App iOS (Objective-C) + servidor FastAPI + dashboard web para controle remoto vi
 - **Dashboard** — HTML/CSS/JS puro
 
 ---
+```
+
 
 ## Estrutura
-
-```
 ```
 eurus/
 ├── server/          # FastAPI + dashboard
