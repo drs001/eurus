@@ -18,6 +18,7 @@ App iOS (Objective-C) + servidor FastAPI + dashboard web para controle remoto vi
 ## Estrutura
 
 ```
+```
 eurus/
 ├── server/          # FastAPI + dashboard
 ├── ios/             # app Objective-C (Theos)
